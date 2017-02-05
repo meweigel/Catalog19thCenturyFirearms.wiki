@@ -2,4 +2,4 @@ A facts catalog of 19th century guns - MEAN Stack RESTful API using MongoDB, Exp
 
 
 
-![](https://scontent-atl3-1.xx.fbcdn.net/v/t31.0-8/16462977_688490154661891_6029885393976786640_o.jpg?oh=f9866a716b116b1ce0e69a926d6f775f&oe=593D75B4)
+![](https://scontent-atl3-1.xx.fbcdn.net/v/t31.0-8/16422209_688860677958172_7133155240986956940_o.jpg?oh=1ff03e68db95916f0793818d9d479bc7&oe=590B31DC)
