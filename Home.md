@@ -1,3 +1,3 @@
-A facts catalog of 19th century guns - MEAN Stack RESTful API using MongoDB, Express.js, AngularJS, Bootstrap and NodeJS
+A Facts Catalog of 19th Century Firearms - MEAN Stack RESTful API using MongoDB, Express.js, AngularJS, Bootstrap and NodeJS - Why 19th Century Firearms? Because the 19th century was the age of the industrial revolution that brought with it great ingenuity and the transition of firearms from flintlocks to smokeless powder modern firearms.
 
 ![](https://github.com/meweigel/Catalog19thCenturyFirearms/blob/master/CurrentScreenshot.png?raw=true)
